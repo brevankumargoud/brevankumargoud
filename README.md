@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # `Revan Kumar Goud Bommagoni`
 
@@ -137,7 +136,7 @@ Building workflows that connect software, APIs, and services.
 
 The AWS SBG LMS provides students with a dedicated platform to explore courses and access organized learning resources.
 
-As the **Technical Lead** for this project, I guided its technical development from requirements and implementation through frontend and backend integration, testing, and production deployment.
+As the **first developer and Technical Lead**, I handled the hands-on development and testing of the initial version, taking the project from requirements and architecture through frontend and backend implementation, integration, and production deployment.
 
 **Engineering highlights:**
 - Full-stack application development and integration
@@ -152,7 +151,29 @@ As the **Technical Lead** for this project, I guided its technical development f
 
 The source repository is private. This section presents the project and its engineering scope without exposing the codebase or sensitive implementation details.
 
-### 02. Security Research and Labs
+### 02. OSL Football Auctioneer
+
+**A football auction management system built for the RGUKT Ongole Football Club's OSL auction workflow.**
+
+What started as a request from seniors turned into a full-stack application used during the club's Season 3 player auction.
+
+I worked on the application end to end, including the auction interface, backend integration, database operations, authentication, auction rules, and performance improvements. I also operated the system during the live auction.
+
+**Engineering highlights:**
+- Full-stack application with React, Node.js, and Supabase
+- Authentication, database access, and role-based security controls
+- Auction sessions, team configuration, player allocation, and purse management
+- Pool-based auction mechanics and unsold-player rounds
+- Performance testing and database optimization
+- Live auction operation and verification
+
+**Technology:** React · Vite · Node.js · Supabase · PostgreSQL
+
+🔗 **[Explore the source code](https://github.com/brevankumargoud/OSL_Football_Auctioneer)**
+
+The project is open source and can serve as a foundation for other similar auction workflows with appropriate modifications.
+
+### 03. Security Research and Labs
 
 I use security labs, CTF challenges, and vulnerability-reproduction exercises to understand how applications fail and how those weaknesses can be investigated and addressed.
 
@@ -166,13 +187,10 @@ I use security labs, CTF challenges, and vulnerability-reproduction exercises to
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=brevankumargoud&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="170" alt="GitHub profile statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brevankumargoud&layout=compact&hide_border=true&theme=transparent" height="170" alt="Most used programming languages" />
-
 <br/><br/>
 
-![GitHub Streak](https://raw.githubusercontent.com/brevankumargoud/brevankumargoud/output/streak.svg)   
+![GitHub Streak](https://raw.githubusercontent.com/brevankumargoud/brevankumargoud/output/streak.svg)
+
 </div>
 
 ---
@@ -181,18 +199,18 @@ I use security labs, CTF challenges, and vulnerability-reproduction exercises to
 
 <div align="center">
 
-![GitHub Activity Graph](https://raw.githubusercontent.com/brevankumargoud/brevankumargoud/output/activity-graph.svg)   
+![GitHub Activity Graph](https://raw.githubusercontent.com/brevankumargoud/brevankumargoud/output/activity-graph.svg)
 
 </div>
 
 ---
-
 
 ## `> contribution_matrix`
 
 <div align="center">
 
 ![Contribution Snake](https://raw.githubusercontent.com/brevankumargoud/brevankumargoud/output/github-snake.svg)
+
 </div>
 
 ---
